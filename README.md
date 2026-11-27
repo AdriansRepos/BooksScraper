@@ -40,7 +40,7 @@ Services/            --> Domain logic and LINQ statistics
 
 1. Clone the repository:
 ```bash
-git clone [https://github.com/AdriansRepos/BookScraper.git](https://github.com/AdriansRepos/BookScraper.git)
+git clone [https://github.com/AdriansRepos/BooksScraper.git](https://github.com/AdriansRepos/BooksScraper.git)
 ```
 
 2. Navigate to the project directory:
@@ -76,8 +76,8 @@ dotnet run
 
 #### Start Screen
 
-![Start Screen](BookScraper/Assets/start_screen.png)
+![Start Screen](BooksScraper/Assets/start_screen.png)
 
 #### Scrapped Webpage
 
-![Scrapped Webpage](BookScraper/Assets/scrapped_webpage.png)
+![Scrapped Webpage](BooksScraper/Assets/scrapped_webpage.png)
