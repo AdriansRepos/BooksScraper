@@ -69,3 +69,15 @@ dotnet run
   }
 ]
 ```
+
+---
+
+### 📸 App Screenshots
+
+#### Start Screen
+
+![Start Screen](BookScraper/Assets/start_screen.png)
+
+#### Scrapped Webpage
+
+![Scrapped Webpage](BookScraper/Assets/scrapped_webpage.png)
